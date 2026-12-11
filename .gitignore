@@ -1,0 +1,11 @@
+/NextDnsService/obj
+/NextDnsService/bin
+/NextDnsService.Client/bin
+/NextDnsService.Client/obj
+/NextDnsService.Shared/bin
+/NextDnsService.Shared/obj
+/NextDnsUpdater/obj
+/NextDnsUpdater/bin
+.idea
+
+

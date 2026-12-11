@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NextDnsService", "NextDnsService\NextDnsService.csproj", "{AD7A4B2B-2A92-4FAD-86FD-2EA973CCF767}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NextDnsUpdater", "NextDnsUpdater\NextDnsUpdater.csproj", "{28EFD3A8-59CC-47CB-85A1-52409FA5116C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NextDnsService.Shared", "NextDnsService.Shared\NextDnsService.Shared.csproj", "{6BF79AC4-1919-46EF-9FE2-0C5960C498A3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NextDnsService.Client", "NextDnsService.Client\NextDnsService.Client.csproj", "{4C1CE7D7-82CA-4684-B6E6-DABDAD17C75B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AD7A4B2B-2A92-4FAD-86FD-2EA973CCF767}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AD7A4B2B-2A92-4FAD-86FD-2EA973CCF767}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AD7A4B2B-2A92-4FAD-86FD-2EA973CCF767}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AD7A4B2B-2A92-4FAD-86FD-2EA973CCF767}.Release|Any CPU.Build.0 = Release|Any CPU
+		{28EFD3A8-59CC-47CB-85A1-52409FA5116C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{28EFD3A8-59CC-47CB-85A1-52409FA5116C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{28EFD3A8-59CC-47CB-85A1-52409FA5116C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{28EFD3A8-59CC-47CB-85A1-52409FA5116C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6BF79AC4-1919-46EF-9FE2-0C5960C498A3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6BF79AC4-1919-46EF-9FE2-0C5960C498A3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6BF79AC4-1919-46EF-9FE2-0C5960C498A3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6BF79AC4-1919-46EF-9FE2-0C5960C498A3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4C1CE7D7-82CA-4684-B6E6-DABDAD17C75B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4C1CE7D7-82CA-4684-B6E6-DABDAD17C75B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4C1CE7D7-82CA-4684-B6E6-DABDAD17C75B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4C1CE7D7-82CA-4684-B6E6-DABDAD17C75B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
