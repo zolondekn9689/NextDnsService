@@ -1,0 +1,41 @@
+name: Publish .NET artifacts
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        project: [NextDnsService, NextDnsUpdater]
+
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-dotnet@v6
+        with:
+          dotnet-version: '10.0.x'
+
+      - name: Publish ${{ matrix.project }}
+        run: >
+          dotnet publish "${{ matrix.project }}/${{ matrix.project }}.csproj"
+          --configuration Release
+          --output publish
+          -p:UseAppHost=false
+
+      - name: Upload ${{ matrix.project }}
+        uses: actions/upload-artifact@v7
+        with:
+          name: ${{ matrix.project }}
+          path: publish/
+          if-no-files-found: error
+          retention-days: 14
