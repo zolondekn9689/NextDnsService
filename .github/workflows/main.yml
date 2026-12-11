@@ -1,0 +1,38 @@
+name: Publish NuGet packages
+
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: read
+  packages: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-dotnet@v6
+        with:
+          dotnet-version: '10.0.x'
+
+      - name: Pack libraries
+        run: |
+          version="${GITHUB_REF_NAME#v}"
+          dotnet pack NextDnsService.Shared/NextDnsService.Shared.csproj \
+            -c Release -p:PackageVersion="$version" -o packages
+          dotnet pack NextDnsService.Client/NextDnsService.Client.csproj \
+            -c Release -p:PackageVersion="$version" -o packages
+
+      - name: Push to GitHub Packages
+        env:
+          NUGET_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          for package in packages/NextDnsService.Shared.*.nupkg packages/NextDnsService.Client.*.nupkg; do
+            dotnet nuget push "$package" \
+              --source https://nuget.pkg.github.com/zolondekn9689/index.json \
+              --api-key "$NUGET_TOKEN" \
+              --skip-duplicate
+          done
